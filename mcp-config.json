@@ -1,0 +1,6 @@
+{
+  "context7": {
+    "transport": "stdio",
+    "command": "npx @upstash/context7-mcp"
+  }
+}

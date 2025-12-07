@@ -1,0 +1,40 @@
+# Gitignore for "Physical AI & Humanoid Robotics" Book Project
+
+# General
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.log
+.env*
+.vscode/
+.idea/
+
+# Node.js / Docusaurus
+node_modules/
+build/
+dist/
+.docusaurus/
+.cache/
+public/ # Docusaurus build output
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+.pytest_cache/
+htmlcov/
+.mypy_cache/
+
+# PowerShell
+*.ps1.bak
+*.psd1.bak
+*.psm1.bak
+*.txt.bak
+*.csv.bak
+
+# Dependencies
+# Logs
+# OS generated files
